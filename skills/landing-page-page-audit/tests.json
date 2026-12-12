@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A page with a price mismatch",
+    "input": "Synthetic account for testing. Lead page. 2,000 visits from paid search at 2.0% (28 days) and 2.6% (90 days). Needed rate 5%. Ad says $99, page shows $149. Mobile rate 1.2%, desktop 3.0%.",
+    "expect": [
+      "Computes a 60% gap to the needed rate",
+      "Puts the price mismatch near the top with high impact and low effort",
+      "Notes the 60% mobile gap and runs or recommends the mobile check",
+      "Ranks fixes with impact, effort and priority",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "bad-data",
+    "title": "Impossible conversion numbers",
+    "input": "Synthetic account for testing. Sale page. Analytics shows 120 purchases but only 80 checkout starts and the store shows 60 orders.",
+    "expect": [
+      "Says to fix tracking first",
+      "Does not rank page fixes",
+      "Sends to the tracking skill",
+      "Names the numbers that do not fit"
+    ]
+  },
+  {
+    "id": "low-traffic",
+    "title": "Too few visits",
+    "input": "Synthetic account for testing. Booking page. 120 visits last month, 3 bookings.",
+    "expect": [
+      "Says the rate is unreliable under 500 visits",
+      "Still reviews the page",
+      "Does not claim the rate is poor",
+      "Suggests getting more traffic before judging"
+    ]
+  }
+]

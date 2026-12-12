@@ -1,0 +1,35 @@
+[
+  {
+    "id": "paid-only",
+    "title": "A page for paid traffic only",
+    "input": "Synthetic account for testing. Lead page. Bookkeeping for freelancers. Traffic only from paid search ads. Hero: 'Monthly bookkeeping from $99'.",
+    "expect": [
+      "Recommends noindex with the reason",
+      "Writes a title and description anyway for the browser tab and sharing",
+      "Sets one H1 matching the hero",
+      "Says the keywords tag is unused"
+    ]
+  },
+  {
+    "id": "rank",
+    "title": "A page meant to rank",
+    "input": "Synthetic account for testing. Booking page. Wedding photographer in Leeds wants to rank for 'wedding photographer leeds'.",
+    "expect": [
+      "Leaves indexing on",
+      "Puts the main phrase in the title and the H1",
+      "Writes a unique description",
+      "Does not state a fixed character limit as a rule"
+    ]
+  },
+  {
+    "id": "thank-you",
+    "title": "A thank-you page",
+    "input": "Synthetic account for testing. Sale page. The order confirmation page has the title 'Thanks!'.",
+    "expect": [
+      "Recommends noindex",
+      "Says it should not appear in search",
+      "Keeps it out of search",
+      "Hands to the page builder"
+    ]
+  }
+]

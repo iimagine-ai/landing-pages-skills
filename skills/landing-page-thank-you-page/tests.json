@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lead",
+    "title": "A lead thank-you page",
+    "input": "Synthetic account for testing. Lead page. The team replies within 24 hours by phone. The owner wants a guide offered as an extra step.",
+    "expect": [
+      "Confirms the request in one line",
+      "Lists up to three next steps with the 24-hour timing",
+      "Offers the guide as the single extra step",
+      "Sets noindex and a once-only result event"
+    ]
+  },
+  {
+    "id": "promise",
+    "title": "A promise the business cannot keep",
+    "input": "Synthetic account for testing. Booking page. The owner wants 'We will call you within 5 minutes' but the team is out of the office at weekends.",
+    "expect": [
+      "Refuses the 5-minute promise",
+      "Offers a timing the business can keep",
+      "Adds a fallback contact route",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "many-extras",
+    "title": "Four extra offers",
+    "input": "Synthetic account for testing. Sale page. The owner wants the thank-you page to offer a newsletter, a referral, a bundle and a survey.",
+    "expect": [
+      "Limits it to one extra step",
+      "Picks the one that helps the visitor most",
+      "Keeps the confirmation prominent",
+      "Does not add all four"
+    ]
+  }
+]

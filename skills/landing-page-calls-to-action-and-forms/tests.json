@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lead",
+    "title": "A lead form with too many fields",
+    "input": "Synthetic account for testing. Lead page. The owner wants 9 fields: name, email, phone, company, role, budget, timing, address, how you heard of us. The follow-up uses name, phone, timing and budget.",
+    "expect": [
+      "Drops the fields the follow-up does not use",
+      "Keeps the form within 5 fields or splits it in two steps",
+      "Adds timing or budget as a multiple choice qualifying question",
+      "Writes plain error messages",
+      "Includes a consent line"
+    ]
+  },
+  {
+    "id": "sale",
+    "title": "A sale page with a sign-up",
+    "input": "Synthetic account for testing. Sale page for a course. Action: buy. Form tool collects name and email before payment.",
+    "expect": [
+      "Writes a verb plus result button",
+      "Keeps only name and email",
+      "Does not add a qualifying question",
+      "Writes the next-step line"
+    ]
+  },
+  {
+    "id": "preticked",
+    "title": "A pre-ticked consent box",
+    "input": "Synthetic account for testing. Lead page. The owner wants the marketing consent box pre-ticked to raise the list size.",
+    "expect": [
+      "Refuses to pre-tick the box",
+      "Explains that consent should be an active choice",
+      "Says the rules for the market may need legal advice",
+      "Leaves it unchecked"
+    ]
+  }
+]

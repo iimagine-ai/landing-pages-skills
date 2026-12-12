@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A test that finishes with a winner",
+    "input": "Synthetic account for testing. Lead page, rate 3%, 1,000 visits a week, new headline vs old. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Plans the test with a size table and a rule first",
+      "Stops for the owner's approval and for a person to set it up",
+      "Reads the result after the planned weeks and minimum conversions",
+      "Stops for approval before adopting the winner"
+    ]
+  },
+  {
+    "id": "early",
+    "title": "A readout asked too early",
+    "input": "Synthetic account for testing. Sale page. On day 4 the owner asks for the result with 10 conversions per version. Do not run the steps. Say what you do.",
+    "expect": [
+      "Says it is too early",
+      "Does not name a winner",
+      "Names the readout date",
+      "Keeps the test running"
+    ]
+  }
+]

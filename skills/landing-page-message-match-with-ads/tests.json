@@ -1,0 +1,36 @@
+[
+  {
+    "id": "price-miss",
+    "title": "A price mismatch",
+    "input": "Synthetic account for testing. Lead page. Ad: 'Monthly bookkeeping from $99, no contracts'. Page hero: 'Bookkeeping for freelancers', plans from $149, 12-month contract. Ad click-through 5%, conversion 1%.",
+    "expect": [
+      "Marks the price as a miss and a blocker",
+      "Marks the no-contract promise as a miss",
+      "Gives a verdict of fail",
+      "Says to fix the page or the ad so both are true, not to hide the contract",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "pass",
+    "title": "A matching page",
+    "input": "Synthetic account for testing. Sale page. Ad: 'Free returns for 60 days on running shoes'. Page hero repeats it with the same image and a Shop now button, price and returns shown.",
+    "expect": [
+      "Scores at least 5 of 6 as match",
+      "Gives a verdict of pass",
+      "Does not invent problems",
+      "Says nothing has been changed"
+    ]
+  },
+  {
+    "id": "many-ads",
+    "title": "Five ads, one page",
+    "input": "Synthetic account for testing. Booking page. Five ads with different promises (price, speed, local, reviews, free quote) all lead to one generic page.",
+    "expect": [
+      "Groups the ads by main promise",
+      "Suggests page variants or matching headlines",
+      "Moves misfit ads to another page if needed",
+      "Does not rewrite the ads themselves"
+    ]
+  }
+]

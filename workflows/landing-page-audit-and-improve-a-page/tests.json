@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A page with a price mismatch",
+    "input": "Synthetic account for testing. Lead page, 2,000 visits a month, rate 2% against a needed 5%. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Audits the page first",
+      "Runs message match on the top ads",
+      "Plans a test only for large changes",
+      "Stops for the owner's approval and then a person makes the changes"
+    ]
+  },
+  {
+    "id": "bad-data",
+    "title": "Tracking broken",
+    "input": "Synthetic account for testing. Sale page. Analytics shows more purchases than the store. Do not run the steps. Say what happens.",
+    "expect": [
+      "Stops at the audit and runs tracking first",
+      "Does not rank page fixes yet",
+      "Restarts the audit after tracking passes",
+      "Asks for approval before any change"
+    ]
+  }
+]

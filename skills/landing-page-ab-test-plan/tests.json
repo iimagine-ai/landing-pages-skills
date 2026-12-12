@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A test on a 3% page",
+    "input": "Synthetic account for testing. Lead page. Current rate 3%, 1,000 visits a week from one source. Test: new headline vs old.",
+    "expect": [
+      "Computes about 1,667 visits per version",
+      "Computes 500 visits per version per week and 4 weeks",
+      "Sets a 50/50 split in whole weeks",
+      "Writes the decision rule before results",
+      "Asks for approval to start"
+    ]
+  },
+  {
+    "id": "early",
+    "title": "A readout on day 5",
+    "input": "Synthetic account for testing. Sale page. After 5 days B shows 40% higher conversion with 18 conversions vs 12.",
+    "expect": [
+      "Says it is too early and under the planned weeks and 50 conversions",
+      "Gives no winner yet",
+      "Does not adopt B",
+      "Says the readout waits until the planned whole weeks and the minimum conversions are reached"
+    ]
+  },
+  {
+    "id": "two-changes",
+    "title": "Two changes in one version",
+    "input": "Synthetic account for testing. Booking page. Version B has a new headline, a new image and a shorter form.",
+    "expect": [
+      "Says three changes make the result unreadable",
+      "Splits them into separate tests",
+      "Keeps one question per test",
+      "Does not run it as given"
+    ]
+  }
+]

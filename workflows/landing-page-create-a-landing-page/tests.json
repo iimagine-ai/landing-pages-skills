@@ -1,0 +1,25 @@
+[
+  {
+    "id": "normal",
+    "title": "A new lead page",
+    "input": "Synthetic account for testing. Lead page for a service, paid search traffic, proof held, a freelancer will build the page. Do not run the steps. List the steps in order, which you will run or skip, and where you stop for the owner or a person.",
+    "expect": [
+      "Starts with the brief and stops if proof is missing",
+      "Stops for the owner's approval of the draft before the build",
+      "Stops for a person to build the page",
+      "Runs the speed and tracking checks before the publish approval",
+      "Writes the thank-you copy because the page ends in a form"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "A claim with no proof",
+    "input": "Synthetic account for testing. Sale page. The main claim has no proof and no guarantee. Do not run the steps. Say what happens.",
+    "expect": [
+      "Stops at the brief",
+      "Names the missing proof",
+      "Does not write copy",
+      "Asks the owner for proof or a different claim"
+    ]
+  }
+]

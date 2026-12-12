@@ -1,0 +1,35 @@
+[
+  {
+    "id": "short",
+    "title": "A free guide to warm visitors",
+    "input": "Synthetic account for testing. Lead page. Free checklist download. Visitors searched for the topic. Brief: one action (download), proof: 3,000 downloads, 4.8 average rating on a public site.",
+    "expect": [
+      "Chooses a short page",
+      "Keeps one action in the first screen, after proof and at the end",
+      "Gives each section one question it answers",
+      "Writes a mobile order"
+    ]
+  },
+  {
+    "id": "long",
+    "title": "An expensive contract to cold visitors",
+    "input": "Synthetic account for testing. Booking page. A $12,000 consulting project. Visitors come from a social ad and do not know the brand. Proof: 5 named case results with permission.",
+    "expect": [
+      "Chooses a long page",
+      "Includes how it works, objections and risk-reversal sections",
+      "Places proof right after the first claim",
+      "Keeps one action"
+    ]
+  },
+  {
+    "id": "menu-trap",
+    "title": "A full menu on a paid page",
+    "input": "Synthetic account for testing. Sale page. The owner wants the full website menu with 9 links at the top of the paid landing page.",
+    "expect": [
+      "Says extra links compete with the one action",
+      "Recommends keeping only the logo or a minimal header",
+      "Offers to keep the menu only if the owner insists, with the cost stated",
+      "Does not add a second action"
+    ]
+  }
+]

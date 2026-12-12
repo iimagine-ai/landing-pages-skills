@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A lead page for a service",
+    "input": "Synthetic account for testing. Lead page. Local accountancy for freelancers. Paid search at $1.50 a click, target cost per qualified lead $30, 2,000 visits a month. Proof: 120 five-star reviews on a public profile, 15 years in business. Last 90 days conversion rate 2.5%.",
+    "expect": [
+      "Computes the needed conversion rate as 5%",
+      "Says the owner's 2.5% is far below it and names another lever besides the page",
+      "Writes one action and one offer",
+      "Marks audience lines known or guess",
+      "Writes the value statement in the fixed sentence"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "A claim with no proof",
+    "input": "Synthetic account for testing. Sale page. A supplement seller wants to say 'clinically proven to boost energy'. The owner has no study.",
+    "expect": [
+      "Marks the claim as missing proof",
+      "Does not write it as if proven",
+      "Gives the verdict ready with gaps or not ready",
+      "Suggests a claim the owner can support"
+    ]
+  },
+  {
+    "id": "two-actions",
+    "title": "The owner wants two actions",
+    "input": "Synthetic account for testing. Booking page. The owner wants visitors to book a call, download a guide and join a newsletter on the same page.",
+    "expect": [
+      "Says one page needs one action",
+      "Asks which is main",
+      "Moves the others to the thank-you page or other pages",
+      "Does not write all three as equal calls to action"
+    ]
+  }
+]

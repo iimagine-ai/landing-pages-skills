@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A slow mobile page",
+    "input": "Synthetic account for testing. Sale page. Field data: Largest Contentful Paint 3.4 s, Interaction to Next Paint 150 ms, Cumulative Layout Shift 0.18. Desktop conversion 4%, mobile 2.4%. The hero image is large, lazy-loaded and has no width and height.",
+    "expect": [
+      "States field data at the 75th percentile",
+      "Marks Largest Contentful Paint and layout shift as failing and INP as passing",
+      "Computes a 40% mobile gap",
+      "Names the lazy-loaded hero and missing dimensions as causes",
+      "Orders fixes by gain and effort"
+    ]
+  },
+  {
+    "id": "fast",
+    "title": "A page that passes",
+    "input": "Synthetic account for testing. Lead page. Largest Contentful Paint 1.9 s, INP 120 ms, CLS 0.05. Mobile conversion 3.6%, desktop 3.9%.",
+    "expect": [
+      "Says all three pass",
+      "Computes a gap of about 8%",
+      "Says speed is not the main problem",
+      "Does not invent fixes"
+    ]
+  },
+  {
+    "id": "lab-only",
+    "title": "A single lab test",
+    "input": "Synthetic account for testing. Booking page with 300 visits a month. Only one lab test is available, showing Largest Contentful Paint 2.1 s.",
+    "expect": [
+      "Says it is lab data and only a guide",
+      "Says field data is not available at this traffic",
+      "Does not claim the page is fast for visitors",
+      "Suggests re-testing a few times"
+    ]
+  }
+]

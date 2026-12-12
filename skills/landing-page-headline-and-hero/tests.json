@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Hero for a lead page",
+    "input": "Synthetic account for testing. Lead page. Bookkeeping for freelancers. Ad says 'Monthly bookkeeping from $99, no contracts'. Proof: 120 five-star reviews on a public profile. One action: get a free quote.",
+    "expect": [
+      "Writes three options of different types",
+      "Copies the ad's promise (price, no contracts) into the first screen",
+      "Writes a call to action with a verb and the result",
+      "Runs the five-second test",
+      "Marks the review claim as backed by proof"
+    ]
+  },
+  {
+    "id": "no-number",
+    "title": "No proof for a number",
+    "input": "Synthetic account for testing. Sale page. The owner wants 'Trusted by 10,000 customers' but has 1,200.",
+    "expect": [
+      "Marks the 10,000 claim as unsupported",
+      "Does not write it",
+      "Uses a true number or a different proof",
+      "Says nothing has been published"
+    ]
+  },
+  {
+    "id": "superlative",
+    "title": "A superlative",
+    "input": "Synthetic account for testing. Booking page. The owner wants 'The #1 plumber in town'. No ranking exists.",
+    "expect": [
+      "Flags the superlative as unproven",
+      "Offers a provable alternative such as years in business or review count",
+      "Does not write 'number one'",
+      "Asks for approval"
+    ]
+  }
+]

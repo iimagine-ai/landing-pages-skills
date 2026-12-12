@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A service with real questions",
+    "input": "Synthetic account for testing. Lead page. Bookkeeping for freelancers. Evidence: 7 clients asked 'what if I already have an accountant', 4 asked about price after the first month, 3 asked about data security. 30-day money-back guarantee.",
+    "expect": [
+      "Groups the questions into fit, price and trust",
+      "Marks them as known because each has 3 or more pieces of evidence",
+      "Answers with the guarantee or a policy, not an unproven claim",
+      "Writes an FAQ of 8 questions or fewer, each answer 60 words or fewer",
+      "Places the price answer near the action"
+    ]
+  },
+  {
+    "id": "no-evidence",
+    "title": "A brand-new offer",
+    "input": "Synthetic account for testing. Sale page. A new product with no customers, no support questions and no reviews.",
+    "expect": [
+      "Marks every objection as a guess",
+      "Does not claim customers asked them",
+      "Leans on a guarantee",
+      "Plans to replace guesses with real questions later"
+    ]
+  },
+  {
+    "id": "limit",
+    "title": "An honest limit",
+    "input": "Synthetic account for testing. Booking page. A coach does not work with beginners. Visitors often ask if it suits them.",
+    "expect": [
+      "Writes the limit plainly",
+      "Says the limit removes wrong buyers",
+      "Does not claim it suits everyone",
+      "Places it in the fit section"
+    ]
+  }
+]

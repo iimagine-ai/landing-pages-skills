@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lead",
+    "title": "A lead form with a separate thank-you page",
+    "input": "Synthetic account for testing. Lead page. Form posts to a separate thank-you page. Traffic from paid search and email. Analytics tool in place.",
+    "expect": [
+      "Lists form submit success as generate_lead and marks it a key event",
+      "Fires on the thank-you page with a protection against reloads",
+      "Keeps the source tags through the form",
+      "Writes tests including the reload and the source tag"
+    ]
+  },
+  {
+    "id": "click-trap",
+    "title": "Counting the button click",
+    "input": "Synthetic account for testing. Sale page. The developer fires the purchase event when the buy button is clicked.",
+    "expect": [
+      "Says the result must fire on a completed payment",
+      "Explains that clicks overcount",
+      "Gives the corrected firing rule",
+      "Does not install anything"
+    ]
+  },
+  {
+    "id": "consent",
+    "title": "Consent refused",
+    "input": "Synthetic account for testing. Lead page in the EU. A visitor refuses tracking consent.",
+    "expect": [
+      "Says events that need consent must not fire",
+      "Says the legal rules may need advice",
+      "Writes a test for a refused-consent visit",
+      "Does not send personal details"
+    ]
+  }
+]
